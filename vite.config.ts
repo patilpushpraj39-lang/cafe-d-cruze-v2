@@ -17,6 +17,6 @@ export default defineConfig({
   },
 
   vite: {
-    base: "/cafe-d-cruze-v2/",
+    base: process.env.VERCEL === "1" ? "/" : "/cafe-d-cruze-v2/",
   },
 });
